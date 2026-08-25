@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Noor Couture | Luxury Women's Fashion</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+        integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- header  -->
+
+    <header>
+
+        <div class="logo">
+            <img src="logo.png" class="img-logo">
+             <span class="logoo">Noor Couture</span>
+        </div>
+
+        <div class="header-icons">
+            <span><i class="fa-regular fa-heart"></i></span>
+            <span><i class="fa-solid fa-cart-shopping"></i></span>
+        </div>
+
+    </header>
+
+    <!-- main  -->
+
+    <main>
+        <h1>Premium Ladies Wear</h1>
+        <p class="subtitle">Luxury fashion with timeless elegance.</p>
+
+        <!-- products  -->
+        <div class="products">
+
+            <!-- Product 1 -->
+
+            <div class="product-card">
+                <img src="images/img1.png">
+                <h2>Luxury Lawn Suit</h2>
+                <p class="price">Rs. 7,999</p>
+                <button class="add-btn"><i class="fa-solid fa-bag-shopping"></i>Add to Bag</button>
+            </div>
+
+            <!-- Product 2 -->
+
+            <div class="product-card">
+                <img src="images/img2.png">
+                <h2> Elegant Embroidered Chiffon Suit</h2>
+                <p class="price">Rs. 6,499</p>
+                <button class="add-btn"><i class="fa-solid fa-bag-shopping"></i>Add to Bag</button>
+            </div>
+
+            <!-- Product 3 -->
+
+            <div class="product-card">
+                <img src="images/img3.png" >
+               <h2>Festive Luxury Collection</h2>
+               <p class="price">Rs. 4,999</p>
+                <button class="add-btn"><i class="fa-solid fa-bag-shopping"></i>Add to Bag</button>
+            </div>
+
+            <!-- Product 4 -->
+
+            <div class="product-card">
+                <img src="images/img4.png">
+                <h2> Premium Printed Lawn Suit</h2>
+                <p class="price">Rs. 3,499</p>
+                <button class="add-btn"><i class="fa-solid fa-bag-shopping"></i>Add to Bag</button>
+            </div>
+
+            <!-- Product 5 -->
+
+            <div class="product-card">
+                <img src="images/img5.png">
+                <h2>Luxury Pret</h2>
+                <p class="price">Rs. 8,499</p>
+                <button class="add-btn"><i class="fa-solid fa-bag-shopping"></i>Add to Bag</button>
+            </div>
+
+             <!-- Product 6 -->
+
+            <div class="product-card">
+                <img src="images/img6.png">
+                <h2>Velvet Elegance Suit</h2>
+                <p class="price">Rs. 6,999</p>
+                <button class="add-btn"><i class="fa-solid fa-bag-shopping"></i>Add to Bag</button>
+            </div>
+
+           <!-- Product 7 -->
+
+            <div class="product-card">
+                <img src="images/img7.png">
+                <h2>Designer Floral Lawn Suit</h2>
+                <p class="price">Rs. 5,499</p>
+                <button class="add-btn"><i class="fa-solid fa-bag-shopping"></i>Add to Bag</button>
+            </div>
+
+          <!-- Product 8 -->
+
+            <div class="product-card">
+                <img src="images/img8.png">
+                <h2>Classic Party Wear Suit</h2>
+                <p class="price">Rs. 18,499</p>
+                <button class="add-btn"><i class="fa-solid fa-bag-shopping"></i>Add to Bag</button>
+            </div>
+
+          <!-- Product 9 -->
+
+            <div class="product-card">
+                <img src="images/img9.png">
+                <h2>Royal Chickenkari Inspired Suit</h2>
+                <p class="price">Rs. 7,499</p>
+                <button class="add-btn"><i class="fa-solid fa-bag-shopping"></i>Add to Bag</button>
+            </div>
+
+          <!-- Product 10 -->
+
+            <div class="product-card">
+                <img src="images/img10.png" >
+                <h2>Mocha Brown Luxury Pret</h2>
+                <p class="price">Rs. 5,499</p>
+                <button class="add-btn"><i class="fa-solid fa-bag-shopping"></i>Add to Bag</button>
+            </div>
+
+          <!-- Product 11 -->
+
+            <div class="product-card">
+                <img src="images/img11.png">
+                <h2>Premium Printed CordSet</h2>
+                <p class="price">Rs. 2,799</p>
+                <button class="add-btn"><i class="fa-solid fa-bag-shopping"></i> Add to Bag</button>
+            </div>
+
+
+            <!-- Product 12 -->
+
+            <div class="product-card">
+                <img src="images/img12.png">
+                <h2>Wedding Collection</h2>
+                <p class="price">Rs. 52,999</p>
+                <button class="add-btn"><i class="fa-solid fa-bag-shopping"></i> Add to Bag</button>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- cart   -->
+
+    <section class="cart-section">
+
+        <div class="cart-header">
+            <h2>Your Cart (<span id="cart-count"> 0</span>)</h2>
+            <button id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <hr>
+
+        <div id="cart-items"></div>
+        <hr>
+
+        <div class="total">
+            <h3>Total:</h3>
+            <h3 id="total-price"> Rs. 0 </h3>
+        </div>
+       
+        <button class="checkout-btn"> Proceed to Checkout</button>
+
+        <!-- SUCCESS MESSAGE CART  -->
+
+        <div id="success-message">
+            <button id="close-message"><i class="fa-solid fa-xmark"></i></button>
+            <h2>🎉 Order Successful!</h2>
+            <p>Thank you for shopping with Noor Couture! ✨ </p>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
